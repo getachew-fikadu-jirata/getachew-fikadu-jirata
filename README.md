@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**getachew-fikadu-jirata/getachew-fikadu-jirata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 🚘 GETACHEW FIKADU JIRATA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### CAR LOTTERY PLATFORM
+
+**Welcome to our official car lottery platform.**
+
+🌍 Amharic | English | العربية
+
+---
+
+### 🚗 OUR PLATFORM
+
+A modern platform for discovering car lottery opportunities.
+
+### ✨ FEATURES
+
+- Multiple car listings
+- High-quality car galleries
+- Flexible ticket pricing
+- Ticket number selection
+- Secure payment submission
+- Manual payment verification
+- Digital ticket confirmation
+- Live lottery countdown
+
+### 🌐 OUR GOAL
+
+To provide a simple, accessible and transparent experience for everyone.
+
+### 📍 ETHIOPIA
+
+**Platform Owner:** Getachew Fikadu Jirata
+
+---
+
+© 2026 Getachew Fikadu Jirata
+
+</div>
